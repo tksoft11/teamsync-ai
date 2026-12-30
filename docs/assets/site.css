@@ -1,0 +1,69 @@
+:root {
+  font-family: "Leelawadee UI", Tahoma, "Noto Sans Thai", system-ui, sans-serif;
+  color: #182a25;
+  background: #f8faf7;
+  line-height: 1.65;
+  --ink: #182a25;
+  --muted: #485e55;
+  --accent: #245b46;
+  --line: #d9e5dd;
+  --panel: #edf4ee;
+}
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; }
+a { color: var(--accent); text-underline-offset: .22em; }
+a:focus-visible { outline: 3px solid #796107; outline-offset: 4px; }
+h1, h2, h3, p { margin: 0; }
+h1, h2, h3 { line-height: 1.3; }
+h2 { font-size: clamp(1.65rem, 4vw, 2.6rem); }
+h3 { font-size: 1.2rem; }
+section[id] { scroll-margin-top: 1rem; }
+.wrap { width: min(100% - 2.5rem, 72rem); margin-inline: auto; }
+.skip { position: absolute; top: .5rem; left: .5rem; transform: translateY(-160%); padding: .5rem 1rem; background: white; z-index: 1; }
+.skip:focus { transform: none; }
+.top { border-bottom: 1px solid var(--line); }
+.bar, .footer { display: flex; align-items: center; justify-content: space-between; gap: .75rem 1.5rem; flex-wrap: wrap; padding-block: .9rem; }
+.brand { display: inline-flex; gap: .38rem; align-items: center; font-size: 1.23rem; font-weight: 800; color: var(--ink); text-decoration: none; }
+.brand img { margin-inline-end: .25rem; }
+.brand span, h1 span { color: var(--accent); }
+nav { display: flex; gap: .25rem clamp(.8rem, 3vw, 2rem); flex-wrap: wrap; }
+nav a, .footer a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 650; text-decoration: none; }
+nav a:hover, .footer a:hover { text-decoration: underline; }
+.hero { display: grid; grid-template-columns: 1.07fr 1fr; align-items: center; gap: clamp(2rem, 6vw, 5.5rem); padding-block: clamp(3rem, 9vw, 7rem); }
+h1 { font-size: clamp(2.2rem, 5.2vw, 4.9rem); letter-spacing: -.035em; }
+.intro { color: var(--muted); font-size: clamp(1.05rem, 2vw, 1.25rem); max-width: 39ch; margin-block: 1.2rem 1.65rem; }
+.button { display: inline-flex; align-items: center; gap: .65rem; min-height: 48px; padding: .55rem 1rem; border-radius: .6rem; background: var(--accent); color: #fff; font-weight: 700; text-decoration: none; }
+.button:hover { background: #183e30; }
+.board { color: #f1fbf4; background: #172e27; border-radius: 1.25rem; padding: clamp(1rem, 3vw, 2rem); box-shadow: 0 16px 36px #15372a19; }
+.board-label { color: #bcdbca; font-weight: 700; margin-bottom: 1.25rem; }
+.node { text-align: center; padding: .7rem .35rem; border: 1px solid #527869; border-radius: .65rem; background: #244439; }
+.node strong, .node span { display: block; }
+.node span { color: #c5ddce; font-size: .85rem; }
+.head, .finish { width: min(100%, 17rem); margin-inline: auto; }
+.finish { background: #cdebd4; color: #193c2c; border-color: #cdebd4; }
+.finish span { color: #3b594b; }
+.steps { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .35rem; margin: 1.3rem 0; padding: 0; position: relative; }
+.steps::before, .steps::after { content: ""; position: absolute; left: 50%; width: 1px; height: 1.3rem; background: #769c8c; }
+.steps::before { bottom: 100%; }
+.steps::after { top: 100%; }
+.approach, .privacy { background: var(--panel); border-block: 1px solid var(--line); padding-block: clamp(2.5rem, 6vw, 5rem); }
+.principles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 1.55rem; }
+.principles article { background: #fff; border: 1px solid var(--line); border-radius: .95rem; padding: 1.3rem; }
+.principles p, .example p, .privacy p { color: var(--muted); margin-top: .6rem; }
+.example { display: grid; grid-template-columns: 1fr 1.1fr; gap: clamp(1rem, 6vw, 4rem); padding-block: clamp(2.5rem, 7vw, 5rem); }
+.example .note { margin-top: 1.2rem; border-inline-start: 3px solid #7ba48c; padding-inline-start: .8rem; }
+.example-list { margin: 0; padding-inline-start: 1.65rem; }
+.example-list li { padding: .85rem 0 .85rem .25rem; border-bottom: 1px solid var(--line); }
+.example-list li::marker { color: var(--accent); font-weight: 750; }
+.example-list strong, .example-list span { display: block; }
+.example-list span { color: var(--muted); }
+.privacy p { max-width: 65ch; }
+.footer { color: var(--muted); font-weight: 700; }
+@media (max-width: 48rem) {
+  .hero, .example, .principles { grid-template-columns: 1fr; }
+}
+@media (max-width: 25rem) {
+  .wrap { width: calc(100% - 1.5rem); }
+  .steps .node { font-size: .9rem; }
+  .steps .node span { font-size: .75rem; }
+}

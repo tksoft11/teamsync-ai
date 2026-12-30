@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ไม่พบหน้านี้ — TeamSync AI</title>
+  <style>
+    body { margin: 0; padding: clamp(1rem, 8vw, 5rem); background: #f8faf7; color: #182a25; font: 1.1rem/1.65 "Leelawadee UI", Tahoma, system-ui, sans-serif; }
+    a { color: #245b46; text-underline-offset: .22em; }
+  </style>
+</head>
+<body>
+  <main>
+    <p>TeamSync AI</p>
+    <h1>ไม่พบหน้านี้</h1>
+    <p>ตรวจสอบที่อยู่เว็บหรือกลับไปที่หน้าแรก</p>
+    <a id="home" href="https://tksoft11.github.io/teamsync-ai/">กลับหน้าแรก</a>
+    <script>
+      if (location.hostname === 'teamsync-ai.com' || location.hostname === 'www.teamsync-ai.com') {
+        document.getElementById('home').href = '/';
+      }
+    </script>
+  </main>
+</body>
+</html>
